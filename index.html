@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="img/dian.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=6">
 <style>
 /* HERO */
 .hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:46vh 0 46px;position:relative;isolation:isolate;overflow:hidden}
@@ -65,11 +65,11 @@
 /* tentang */
 .about{display:grid;gap:28px;align-items:center}
 @media(min-width:900px){.about{grid-template-columns:1fr 1fr;gap:56px}}
-.stack{position:relative;padding:0 0 40px 0}
-.stack .a{aspect-ratio:16/10}.stack .a img{width:100%;height:100%;object-fit:cover}
-.stack .b{position:absolute;right:-4px;bottom:0;width:38%;aspect-ratio:9/16;box-shadow:var(--sh)}
-.stack .b img{width:100%;height:100%;object-fit:cover}
-.stack .badge{position:absolute;left:14px;bottom:56px;background:var(--grad);color:#1a1405;border-radius:12px;padding:8px 14px;font-weight:600;font-size:11.5px;box-shadow:var(--sh)}
+.stack{display:grid;grid-template-columns:1.6fr 1fr;gap:10px;position:relative}
+.stack .a,.stack .b{height:clamp(230px,60vw,420px);box-shadow:var(--sh)}
+.stack .a img,.stack .b img{width:100%;height:100%;object-fit:cover;display:block}
+.stack .badge{position:absolute;left:12px;bottom:12px;z-index:2;background:var(--grad);color:#1a1405;border-radius:999px;padding:6px 12px;font-weight:600;font-size:11px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+@media(min-width:900px){.stack{gap:14px}.stack .badge{left:16px;bottom:16px;font-size:12px;padding:8px 14px}}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
 .feat div{padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);box-shadow:0 4px 14px rgba(120,90,30,.06)}
 .feat b{display:block;font-size:12.5px;color:var(--gold2);margin-bottom:2px}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0907">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>Menu Prasmanan &amp; Nasi Box · Dian Brawijaya Kota Batu</title>
+<meta name="description" content="Menu makan pagi, siang, malam prasmanan dan nasi box Resto Brawijaya Kota Batu, mulai Rp20.000. Pesan via WhatsApp Dian 0813-3330-0656.">
+<meta property="og:title" content="Menu Prasmanan &amp; Nasi Box · Dian Brawijaya">
+<meta property="og:description" content="Makan pagi, siang, malam prasmanan dan nasi box mulai Rp20.000. Pesan langsung via WhatsApp.">
+<meta property="og:image" content="https://brawijayaolehdian.github.io/video/prasmanan-resto.jpg">
+<link rel="icon" href="img/dian.jpg"><link rel="apple-touch-icon" href="img/dian.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=3">
+<style>
+.mh{position:relative;padding:calc(88px + env(safe-area-inset-top,0px)) 0 34px;text-align:center;isolation:isolate;overflow:hidden}
+.mh:before{content:"";position:absolute;inset:0;z-index:-2;background:url(video/prasmanan-resto.jpg) center 30%/cover;filter:blur(2px) brightness(.45);transform:scale(1.08)}
+.mh:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,9,7,.4),var(--bg))}
+.mh h1{font-family:'Playfair Display',serif;font-size:clamp(28px,8vw,52px);line-height:1.1;margin:10px 0 8px}
+.mh p{max-width:560px;margin:0 auto;font-size:13px;color:#d9d0bb;text-align:justify;text-align-last:center}
+.sticky{position:sticky;top:calc(62px + env(safe-area-inset-top,0px));z-index:30;background:rgba(10,9,7,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px 0 8px}
+.cats button{padding:9px 4px;border-radius:10px;border:1px solid var(--line);font-size:11.5px;color:var(--mut);line-height:1.2;transition:.2s}
+.cats button b{display:block;font-family:'Playfair Display',serif;font-size:14px;color:var(--txt)}
+.cats button.on{background:var(--grad);color:#3a2c08;border-color:transparent}
+.cats button.on b{color:#1a1405}
+.prices{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 0 10px;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.prices::-webkit-scrollbar{display:none}
+.prices button{flex:0 0 auto;scroll-snap-align:center;font-size:12px;padding:7px 13px;border-radius:999px;border:1px solid var(--line);color:var(--gold2);font-weight:500}
+.prices button.on{background:#f3d98b;color:#1a1405;font-weight:600}
+.info{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:26px 0 16px;flex-wrap:wrap}
+.info h2{font-family:'Playfair Display',serif;font-size:clamp(20px,5vw,30px);line-height:1.2}
+.info .pr{font-family:'Playfair Display',serif;font-size:clamp(24px,6vw,36px);font-weight:800}
+.info .pr small{font-family:'Poppins';font-size:11px;font-weight:400;color:var(--mut)}
+.pkg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:700px){.pkg{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.pkg.c3{grid-template-columns:repeat(3,1fr)}.pkg.c4{grid-template-columns:repeat(4,1fr)}}
+.pc{position:relative;padding:22px 18px 18px;display:flex;flex-direction:column;background:linear-gradient(180deg,#1b1711,#0f0d0a)}
+.pc:before,.pc:after{content:"";position:absolute;width:26px;height:26px;border:1.5px solid var(--gold);pointer-events:none}
+.pc:before{top:8px;left:8px;border-right:0;border-bottom:0;border-top-left-radius:8px}
+.pc:after{bottom:8px;right:8px;border-left:0;border-top:0;border-bottom-right-radius:8px}
+.pc .hd{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}
+.pc h3{font-family:'Playfair Display',serif;font-size:22px;letter-spacing:.04em}
+.pc .cnt{font-size:10.5px;color:var(--mut);letter-spacing:.08em;text-transform:uppercase}
+.pc ol{list-style:none;counter-reset:m;display:grid;gap:5px;flex:1;font-size:13px}
+.pc li{counter-increment:m;display:flex;gap:10px;align-items:baseline;border-bottom:1px dashed rgba(212,175,55,.12);padding-bottom:5px}
+.pc li:before{content:counter(m,decimal-leading-zero);font-size:10px;color:var(--gold);font-weight:600;min-width:16px}
+.pc .btn{margin-top:16px;width:100%}
+.tbl{margin-top:36px;padding:18px}
+.tbl h3{font-family:'Playfair Display',serif;font-size:18px;color:var(--gold2);margin-bottom:10px}
+.tbl .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.tbl a{display:flex;justify-content:space-between;font-size:12px;border:1px solid var(--line);border-radius:10px;padding:8px 11px;color:var(--mut)}
+.tbl a b{color:var(--gold2);font-weight:600}
+.tbl a:hover{border-color:var(--gold)}
+.terms{margin-top:22px;font-size:12px;color:var(--mut)}
+.terms li{margin:0 0 6px 18px;text-align:justify}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:95;display:none;background:rgba(0,0,0,.7);align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.sheet .in{width:min(640px,100%);max-height:92vh;max-height:92svh;overflow:auto;background:#14110c;border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;padding:20px 18px calc(20px + var(--safe-b));animation:up .3s ease;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+@media(min-width:700px){.sheet{align-items:center}.sheet .in{border-radius:20px;border-bottom:1px solid var(--line)}}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.sheet .grab{width:42px;height:4px;border-radius:4px;background:var(--line);margin:-6px auto 14px}
+.sheet h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--gold2)}
+.sheet .sum{font-size:12px;color:var(--mut);margin:4px 0 14px}
+.sheet .x{position:absolute;right:14px;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);color:var(--gold2);font-size:20px}
+.sheet .in{position:relative}
+.tot{display:flex;justify-content:space-between;align-items:center;margin:14px 0 4px;padding:12px 14px;border:1px dashed var(--gold);border-radius:12px;font-size:12px}
+.tot b{font-family:'Playfair Display',serif;font-size:20px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></symbol>
+</svg>
+<nav class="nav s" id="nav"><div class="wrap">
+ <a href="index.html" class="brand"><img src="img/dian.jpg" alt="Dian Brawijaya"><span><b>Dian Brawijaya</b><small>Menu Resto &amp; Catering</small></span></a>
+ <div style="display:flex;gap:8px"><a class="btn btn-o hide-m" href="index.html">← Beranda</a><a class="btn btn-g" href="https://wa.me/6281333300656?text=Halo%20Mbak%20Dian%2C%20saya%20mau%20tanya%20menu%20prasmanan%2Fnasi%20box" target="_blank" rel="noopener">Tanya Menu</a></div>
+</div></nav>
+
+<header class="mh"><div class="wrap">
+ <span class="eyebrow">Resto &amp; Catering Brawijaya</span>
+ <h1>Menu <span class="gold">Prasmanan</span><br>&amp; <span class="gold">Nasi Box</span></h1>
+ <p>Pilih waktu makan, lalu pilih harga per orang. Setiap harga punya beberapa paket menu. Tekan "Pesan Paket Ini" untuk mengirim pesanan langsung ke WhatsApp Mbak Dian. Melayani makan di resto, catering ke lokasi, dan nasi kotak.</p>
+</div></header>
+
+<div class="sticky"><div class="wrap">
+ <div class="cats" id="cats"></div>
+ <div class="prices" id="prices"></div>
+</div></div>
+
+<main class="wrap" style="padding-bottom:40px">
+ <div class="info"><div><span class="eyebrow" id="ey"></span><h2 id="ttl"></h2></div><div class="pr gold" id="pr"></div></div>
+ <div class="pkg" id="pkg"></div>
+ <div class="card tbl"><h3>Semua Pilihan Harga</h3><div class="g" id="all"></div></div>
+ <ul class="terms">
+  <li>Harga per orang (prasmanan) atau per kotak (nasi box). Menu dapat disesuaikan sesuai permintaan.</li>
+  <li>Mohon pesan minimal H-2 untuk rombongan besar dan catering ke lokasi.</li>
+  <li>Selain makan, Mbak Dian juga melayani tiket wisata, outbound, hotel/villa, sewa bus/mobil, dan kunjungan industri. Jangan lupa sekalian pesan tiket wisata Batu.</li>
+ </ul>
+ <div class="center" style="margin-top:22px;text-align:center"><a class="btn btn-o" href="index.html#reservasi">Reservasi Layanan Lain</a></div>
+</main>
+
+<footer><div class="wrap"><div class="serif gold" style="font-size:20px;font-weight:700">Brawijaya</div><p style="text-align:center;margin-top:6px">Dian Rahmawati · WA 0813-3330-0656 · Jl. Diponegoro 86, Kota Batu</p></div></footer>
+
+<a class="fab" href="https://wa.me/6281333300656" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<nav class="dock" aria-label="Navigasi cepat">
+ <a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 9.5V21h14V9.5"/></svg>Beranda</a>
+ <a href="index.html#layanan"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Layanan</a>
+ <a class="wa" href="https://wa.me/6281333300656" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span><i>Chat</i></a>
+ <a class="on" href="#top"><svg viewBox="0 0 24 24"><path d="M5 3v8a3 3 0 0 0 3 3v7M8 3v6M11 3v8a3 3 0 0 1-3 3M17 21V3c-2.5 1.5-3 5-3 8h3"/></svg>Menu</a>
+ <a href="index.html#reservasi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15h3"/></svg>Reservasi</a>
+</nav>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t"><div class="in">
+ <div class="grab"></div><button class="x" type="button" aria-label="Tutup">×</button>
+ <h3 id="sh-t"></h3><div class="sum" id="sh-s"></div>
+ <form id="of" novalidate><div class="fgrid">
+  <div class="fld"><label for="o_nama">Nama Pemesan <span class="req">*</span></label><input id="o_nama" name="nama" autocomplete="name"></div>
+  <div class="fld"><label for="o_hp">No. WhatsApp <span class="req">*</span></label><input id="o_hp" name="hp" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx"></div>
+  <div class="fld"><label for="o_asal">Instansi / Kota Asal</label><input id="o_asal" name="asal"></div>
+  <div class="fld" id="w_lay"><label for="o_lay">Layanan</label><select id="o_lay" name="lay"><option>Makan di Resto Brawijaya</option><option>Catering ke lokasi acara</option></select></div>
+  <div class="fld"><label for="o_tgl">Tanggal <span class="req">*</span></label><input id="o_tgl" name="tgl" type="date"></div>
+  <div class="fld"><label for="o_jam">Jam</label><input id="o_jam" name="jam" type="time"></div>
+  <div class="fld"><label for="o_jml" id="l_jml">Jumlah Porsi <span class="req">*</span></label><input id="o_jml" name="jml" type="number" inputmode="numeric" min="1" placeholder="Mis. 100"></div>
+  <div class="fld full" id="w_alm"><label for="o_alm">Alamat Pengiriman / Lokasi Acara <span class="req">*</span></label><input id="o_alm" name="alm"></div>
+  <div class="fld full"><label for="o_cat">Catatan</label><textarea id="o_cat" name="cat" placeholder="Ganti menu, tidak pedas, alergi, dll."></textarea></div>
+ </div>
+ <div class="tot"><span>Perkiraan total<br><small class="note" id="tot-n"></small></span><b class="gold" id="tot">Rp0</b></div>
+ <button class="btn btn-g" style="width:100%;margin-top:10px" type="submit"><svg><use href="#i-wa"/></svg>Kirim Pesanan via WhatsApp</button>
+ <p class="note" style="margin-top:8px;text-align:center">Total hanya perkiraan. Harga final dikonfirmasi oleh Mbak Dian.</p>
+ </form>
+</div></div>
+
+<script>
+const WA='6281333300656';
+const DATA=[{"key":"pagi","name":"Makan Pagi Prasmanan","tiers":[{"price":20000,"paket":[["Nasi putih","Soto + ayam goreng","Bakmie","Tempe goreng","Sambal","Kerupuk","Teh manis"],["Nasi putih","Kare ayam","Bihun goreng","Tempe mendoan","Sambal","Buah","Teh manis"],["Nasi putih","Ayam goreng","Pecel","Tempe goreng","Sambal","Kerupuk","Teh manis"]]},{"price":25000,"paket":[["Nasi putih","Soto + ayam goreng","Bakmie","Tempe goreng","Telur rebus 1/2","Sambal","Kerupuk","Teh manis"],["Nasi putih","Kare ayam","Bihun goreng","Tempe mendoan","Orak-arik telur","Sambal","Buah","Air mineral"],["Nasi putih","Ayam goreng","Pecel","Tempe goreng","Omlet telur","Sambal","Kerupuk","Teh manis"]]},{"price":27500,"paket":[["Nasi putih","Soto + ayam goreng","Bakmie","Tempe goreng","Telur rebus 1/2","Sambal","Kerupuk","Teh manis","Buah","Air mineral"],["Nasi putih","Kare ayam","Bihun goreng","Tempe mendoan","Orak-arik telur","Sambal","Buah","Air mineral","Kerupuk","Teh manis"],["Nasi putih","Ayam goreng","Pecel","Tempe goreng","Omlet telur","Sambal","Kerupuk","Teh manis","Buah","Air mineral"]]},{"price":30000,"paket":[["Nasi putih","Soto + ayam goreng","Bakmie","Tempe goreng","Telur rebus 1/2","Pecel","Sambal","Kerupuk","Buah","Teh manis","Air mineral"],["Nasi putih","Kare ayam","Bihun goreng","Tempe mendoan","Orak-arik telur","Tumis kacang panjang","Sambal","Buah","Air mineral","Kerupuk","Teh manis"],["Nasi putih","Ayam goreng","Pecel","Tempe goreng","Omlet telur","Rolade","Sambal","Kerupuk","Teh manis","Buah","Air mineral"]]},{"price":32500,"paket":[["Nasi putih","Rawon daging","Pecel","Tempe goreng","Telur rebus 1/2","Sambal","Kerupuk","Buah","Teh manis","Air mineral"],["Nasi putih","Soto daging","Telur rebus 1/2","Bihun","Tempe mendoan","Sambal","Buah","Air mineral","Kerupuk","Teh manis"],["Nasi putih","Empal daging","Cah touge tahu","Kering tempe","Bakmie","Sambal","Kerupuk","Teh manis","Buah","Air mineral"]]},{"price":35000,"paket":[["Nasi putih 50%","Nasi goreng Jawa 50%","Rawon daging","Pecel","Telur rebus 1/2","Tempe goreng","Kerupuk","Sambal","Buah","Teh manis","Air mineral"],["Nasi putih","Bali telur","Empal daging","Cah touge tahu","Bakmie","Kering tempe","Sambal","Kerupuk","Teh manis","Buah","Air mineral"],["Nasi putih 50%","Nasi goreng Hong Kong 50%","Soto daging","Bihun","Telur rebus 1/2","Tempe mendoan","Kerupuk","Sambal","Buah","Teh manis","Air mineral"]]},{"price":40000,"paket":[["Nasi putih 50%","Nasi goreng Jawa 50%","Rawon daging","Pecel","Telur rebus 1/2","Tempe goreng","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral"],["Nasi putih","Bali telur","Empal daging","Cah touge tahu","Bakmie","Kering tempe","Sambal","Kerupuk","Teh manis","Fruit salad","Air mineral"],["Nasi putih 50%","Nasi goreng Hong Kong 50%","Soto daging","Bihun","Telur rebus 1/2","Tempe mendoan","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral"]]},{"price":42500,"paket":[["Nasi putih","Bakso sapi komplit","Rawon daging","Pecel","Telur rebus 1/2","Tempe goreng","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral"],["Nasi putih","Bali telur","Empal daging","Cah touge tahu","Bakmie","Kering tempe","Sambal","Kerupuk","Teh manis","Fruit salad","Air mineral"],["Nasi putih","Bakso sapi komplit","Soto daging","Bihun","Telur rebus 1/2","Tempe mendoan","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral"]]},{"price":47500,"paket":[["Nasi putih","Bakso komplit","Rawon daging","Pecel","Telur asin 1/2","Tempe goreng","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral"],["Nasi putih","Bakso sapi komplit","Empal daging","Cah touge tahu","Bakmie","Kering tempe","Sambal","Kerupuk","Teh manis","Fruit salad","Air mineral"],["Nasi putih","Bakso sapi komplit","Soto daging","Bihun","Telur rebus 1/2","Tempe mendoan","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral"]]},{"price":50000,"paket":[["Nasi putih","Bakso komplit","Rawon daging","Pecel","Telur asin 1/2","Tempe goreng","Prekedel kentang","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral"],["Nasi putih","Bakso sapi komplit","Empal daging","Cah touge tahu","Bakmie","Kering tempe","Dadar telur","Sambal","Kerupuk","Teh manis","Fruit salad","Air mineral"],["Nasi putih","Bakso sapi komplit","Soto daging","Bihun","Telur rebus 1/2","Tempe mendoan","Prekedel kentang","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral"]]},{"price":52500,"paket":[["Nasi putih","Bakso komplit","Rawon daging","Pecel","Telur asin 1/2","Tempe goreng","Prekedel kentang","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral","Bubur sum sum"],["Nasi putih","Bakso sapi komplit","Empal daging","Cah touge tahu","Bakmie","Kering tempe","Dadar telur","Sambal","Kerupuk","Teh manis","Fruit salad","Air mineral","Bubur sum sum"],["Nasi putih","Bakso sapi komplit","Soto daging","Bihun","Telur rebus 1/2","Tempe mendoan","Prekedel kentang","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral","Bubur sum sum"]]},{"price":55000,"paket":[["Nasi putih","Bakso komplit","Rawon daging","Pecel","Telur asin 1/2","Tempe goreng","Prekedel kentang","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral","Bubur sum sum","Jus jambu"],["Nasi putih","Bakso sapi komplit","Empal daging","Cah touge tahu","Bakmie","Kering tempe","Dadar telur","Sambal","Kerupuk","Teh manis","Fruit salad","Air mineral","Bubur sum sum"],["Nasi putih","Bakso sapi komplit","Soto daging","Bihun","Telur rebus 1/2","Tempe mendoan","Prekedel kentang","Kerupuk","Sambal","Fruit salad","Teh manis","Air mineral","Bubur sum sum","Jus jambu"]]}]},{"key":"siang","name":"Makan Siang Prasmanan","tiers":[{"price":20000,"paket":[["Nasi putih","Ayam bakar","Sayur asem","Urap-urap","Bakwan jagung","Sambal","Teh manis"],["Nasi putih","Ayam bumbu rujak","Sayur lodeh","Tempe goreng","Sambal","Buah","Air mineral"],["Nasi putih","Lele goreng","Cah kangkung","Terong balado","Sambal","Buah","Teh manis"]]},{"price":25000,"paket":[["Nasi putih","Ayam bakar","Sayur asem","Urap-urap","Bakwan jagung","Sambal","Teh manis","Kerupuk","Air mineral"],["Nasi putih","Ayam bumbu rujak","Sayur lodeh","Tumis tempe","Bakwan jagung","Sambal","Buah","Air mineral","Teh manis"],["Nasi putih","Ikan goreng","Cah kangkung","Terong balado","Sambal","Kerupuk","Teh manis","Air mineral"]]},{"price":27500,"paket":[["Nasi putih","Ayam bakar","Sayur asem","Urap-urap","Bakwan jagung","Pepes","Sambal","Teh manis","Kerupuk","Air mineral"],["Nasi putih","Ayam bumbu rujak","Sayur lodeh","Tumis tempe","Bakwan jagung","Pepes","Sambal","Buah","Air mineral","Teh manis"],["Nasi putih","Ikan goreng","Cah kangkung","Terong balado","Tahu/tempe penyet","Pepes","Sambal","Kerupuk","Teh manis","Air mineral"]]},{"price":30000,"paket":[["Nasi putih","Ayam bakar","Sayur asem","Urap-urap","Bakwan jagung","Pepes","Sambal","Es buah","Kerupuk","Air mineral"],["Nasi putih","Ayam bumbu rujak","Sayur lodeh","Tumis tempe","Bakwan jagung","Pepes","Sambal","Buah","Air mineral","Es dawet"],["Nasi putih","Ikan goreng","Cah kangkung","Terong balado","Tahu/tempe penyet","Pepes","Sambal","Kerupuk","Es melon serut","Air mineral"]]},{"price":32500,"paket":[["Nasi putih","Ayam bakar","Sayur asem","Urap-urap","Tumis tempe","Bakwan jagung","Pepes","Sambal","Es buah","Kerupuk","Air mineral"],["Nasi putih","Ayam bumbu rujak","Sayur lodeh","Tumis tempe","Bakwan jagung","Pepes","Urap-urap","Sambal","Buah","Air mineral","Es dawet"],["Nasi putih","Ikan goreng","Cah kangkung","Terong balado","Tahu/tempe penyet","Pepes","Bakwan jagung","Sambal","Kerupuk","Es melon serut","Air mineral"]]},{"price":35000,"paket":[["Nasi putih","Ayam bakar","Sayur asem","Urap-urap","Tumis tempe","Bakwan jagung","Udang goreng","Sambal","Es buah","Kerupuk","Air mineral"],["Nasi putih","Ayam bumbu rujak","Sayur lodeh","Tumis tempe","Bakwan jagung","Udang goreng","Urap-urap","Sambal","Buah","Air mineral","Es dawet"],["Nasi putih","Ikan goreng","Cah kangkung","Terong balado","Tahu/tempe penyet","Udang goreng","Bakwan jagung","Sambal","Kerupuk","Es melon serut","Air mineral"]]},{"price":40000,"paket":[["Nasi putih","Sate komoh","Sayur asem","Urap-urap","Tumis tempe","Bakwan jagung","Udang goreng tepung","Sambal","Es buah","Kerupuk","Air mineral"],["Nasi putih","Empal daging","Sayur lodeh","Tumis tempe","Terancam","Pepes ikan","Sambal","Kerupuk","Air mineral","Es dawet"],["Nasi putih","Ikan goreng","Cah kangkung","Terong balado","Tempe penyet","Udang goreng","Rolade daging","Sambal","Kerupuk","Es melon serut","Air mineral"]]},{"price":42500,"paket":[["Nasi putih","Ayam bakar","Sayur asem","Urap-urap","Tempe bacem","Bakwan","Udang goreng tepung","Ikan asin","Sambal","Es buah","Kerupuk","Air mineral"],["Nasi putih","Sate komoh/rendang","Sayur lodeh","Tumis daun pepaya teri","Rolade daging","Pepes ikan","Sambal","Buah","Air mineral","Es dawet","Kerupuk"],["Nasi putih","Ikan goreng","Cah kangkung","Terong balado","Tempe penyet","Telur balado 1/2","Rolade daging","Tahu goreng","Sambal","Kerupuk","Es melon serut","Air mineral"]]},{"price":45000,"paket":[["Nasi putih","Bakso komplit","Ayam bakar","Sayur asem","Urap-urap","Bakwan jagung","Pepes","Es dawet","Sambal","Kerupuk","Air mineral"],["Nasi putih","Bakso komplit","Ayam bumbu rujak","Sayur lodeh","Tumis tempe","Bakwan jagung","Pepes","Es dawet","Air mineral","Sambal","Kerupuk"],["Nasi putih","Bakso komplit","Ikan goreng","Terong balado","Tempe penyet/tahu","Pepes","Es melon serut","Sambal","Kerupuk","Air mineral"]]},{"price":47500,"paket":[["Nasi putih","Nasi goreng","Ayam bakar","Bakso","Sayur asem","Urap-urap","Bakwan jagung","Pepes","Es dawet","Sambal","Kerupuk","Air mineral"],["Nasi putih","Nasi goreng","Bakso","Ayam bumbu rujak","Sayur lodeh","Tumis tempe","Bakwan jagung","Pepes","Es dawet","Sambal","Kerupuk","Air mineral"],["Nasi putih","Nasi goreng","Bakso","Ikan goreng","Cah kangkung","Terong balado","Pepes","Es melon serut","Kerupuk","Sambal","Air mineral"]]},{"price":50000,"paket":[["Nasi putih","Bakso komplit","Ayam bakar Jawa 1/4 ekor","Sayur asem","Urap-urap","Bakwan jagung","Tempe bacem","Es buah","Sambal","Kerupuk","Air mineral"],["Nasi putih","Bakso komplit","Sate komoh","Sayur lodeh","Tumis daun pepaya teri","Ikan asin","Rolade daging","Bakwan jagung","Es dawet","Sambal","Kerupuk","Air mineral"],["Nasi putih","Bakso komplit","Ikan bakar","Rolade daging","Cah kangkung","Terong balado","Penyet tempe","Pepes ikan","Kerupuk","Sambal","Air mineral","Es melon serut"]]},{"price":52500,"paket":[["Nasi putih","Nasi goreng","Bakso komplit","Ayam bakar Jawa 1/4 ekor","Sayur asem","Urap-urap","Bakwan jagung","Tempe bacem","Es buah","Sambal","Kerupuk","Air mineral"],["Nasi putih","Nasi goreng","Bakso komplit","Sate komoh","Sayur lodeh","Tumis daun pepaya teri","Ikan asin","Rolade daging","Bakwan jagung","Es dawet","Sambal","Kerupuk","Air mineral"],["Nasi putih","Nasi goreng","Bakso komplit","Ikan bakar","Rolade daging","Cah kangkung","Penyet tempe","Balado terong","Pepes ikan","Kerupuk","Sambal","Air mineral","Es melon serut"]]},{"price":55000,"paket":[["Nasi putih","Nasi goreng","Bakso komplit","Ayam bakar Jawa 1/4 ekor","Sayur asem","Urap-urap","Bakwan jagung","Tempe bacem","Es buah","Sambal","Kerupuk","Air mineral","Teh manis"],["Nasi putih","Nasi goreng","Bakso komplit","Sate komoh","Sayur lodeh","Tumis daun pepaya teri","Ikan asin","Rolade daging","Bakwan jagung","Es dawet","Sambal","Kerupuk","Air mineral","Teh manis"],["Nasi putih","Nasi goreng","Bakso komplit","Ikan bakar","Rolade daging","Cah kangkung","Penyet tempe","Balado terong","Pepes ikan","Kerupuk","Sambal","Air mineral","Es melon serut","Teh manis"]]},{"price":57500,"paket":[["Nasi putih","Nasi goreng","Bakso komplit","Ayam bakar Jawa 1/4 ekor","Sayur asem","Urap-urap","Bakwan jagung","Tempe bacem","Es buah","Sambal","Kerupuk","Air mineral","Teh manis","Fruit salad"],["Nasi putih","Nasi goreng","Bakso komplit","Sate komoh","Sayur lodeh","Tumis daun pepaya teri","Ikan asin","Rolade daging","Bakwan jagung","Es dawet","Sambal","Kerupuk","Air mineral","Teh manis","Fruit salad"],["Nasi putih","Nasi goreng","Bakso komplit","Ikan bakar","Rolade daging","Cah kangkung","Penyet tempe","Balado terong","Pepes ikan","Kerupuk","Sambal","Air mineral","Es melon serut","Teh manis","Fruit salad"]]}]},{"key":"malam","name":"Makan Malam Prasmanan","tiers":[{"price":20000,"paket":[["Nasi putih","Ayam kecap","Cap cay","Bihun","Sambal","Kerupuk","Teh manis"],["Nasi putih","Dori asam manis","Cah sawi hijau","Bakmie","Sambal","Buah","Teh panas"],["Nasi putih","Ayam kaloke","Soup","Prekedel tahu","Sambal","Kerupuk","Teh panas"]]},{"price":25000,"paket":[["Nasi putih","Ayam kecap","Cap cay","Bihun","Fuyung hay","Sambal","Kerupuk","Teh manis"],["Nasi putih","Dori asam manis","Cah sawi hijau","Bakmie","Omlet","Sambal","Buah","Teh panas"],["Nasi putih","Ayam kaloke","Soup","Prekedel tahu","Bakmie","Sambal","Kerupuk","Teh panas"]]},{"price":27500,"paket":[["Nasi putih","Ayam kecap","Cap cay","Bihun","Fuyung hay","Jamur crispy","Sambal","Kerupuk","Teh manis","Buah","Air mineral"],["Nasi putih","Dori asam manis","Cah sawi hijau","Bakmie","Omlet","Tahu kikil","Kerupuk","Sambal","Buah","Teh panas","Air mineral"],["Nasi putih","Ayam kaloke","Soup","Prekedel kentang","Bakmie","Tahu crispy","Sambal","Kerupuk","Teh panas","Buah","Air mineral"]]},{"price":32500,"paket":[["Nasi putih","Daging paprika lada hitam","Cap cay","Bakmie","Fuyung hay","Tahu kikil","Sambal","Kerupuk","Teh manis","Buah","Air mineral"],["Nasi putih","Dori asam manis","Udang goreng tepung","Bihun","Omlet","Cah sawi hijau","Kerupuk","Sambal","Buah","Teh panas","Air mineral"],["Nasi putih","Ayam kaloke","Udang goreng tepung","Tahu kikil","Soup","Jamur crispy","Sambal","Kerupuk","Teh panas","Buah","Air mineral"]]},{"price":36500,"paket":[["Nasi putih","Daging paprika lada hitam","Cap cay","Bakmie","Fuyung hay","Tahu kikil","Rolade daging","Sambal","Kerupuk","Teh panas","Buah","Air mineral"],["Nasi putih","Dori asam manis","Udang goreng tepung","Bihun","Omlet","Cah sawi hijau","Rolade daging","Kerupuk","Sambal","Buah","Teh panas","Air mineral"],["Nasi putih","Ayam kaloke","Udang goreng tepung","Tahu kikil","Soup","Jamur crispy","Rolade daging","Sambal","Kerupuk","Teh panas","Buah","Air mineral"]]},{"price":40000,"paket":[["Nasi putih","Daging lada hitam","Cap cay","Bakmie","Fuyung hay","Tahu kikil","Rolade daging","Sambal","Kerupuk","Teh panas","Salad buah","Air mineral"],["Nasi putih","Dori asam manis","Udang goreng tepung","Bihun","Omlet","Cah sawi hijau","Rolade daging","Kerupuk","Sambal","Salad buah","Teh panas","Air mineral"],["Nasi putih","Ayam kaloke","Udang goreng tepung","Tahu kikil","Soup","Jamur crispy","Rolade daging","Sambal","Kerupuk","Teh panas","Salad buah","Air mineral"]]},{"price":42500,"paket":[["Nasi putih","Bakso komplit","Ayam kecap","Cap cay","Bihun","Fuyung hay","Jamur crispy","Sambal","Kerupuk","Teh panas","Buah","Air mineral"],["Nasi putih","Bakso komplit","Dori asam manis","Bakmie","Omlet","Cah sawi hijau","Tahu kikil","Kerupuk","Sambal","Buah","Teh panas","Air mineral"],["Nasi putih","Bakso komplit","Ayam kaloke","Prekedel kentang","Soup","Tahu crispy","Bakmie","Sambal","Kerupuk","Teh panas","Buah","Air mineral"]]},{"price":47500,"paket":[["Nasi putih","Bakso komplit","Daging lada hitam","Ayam kecap","Cap cay","Bihun","Fuyung hay","Sambal","Kerupuk","Teh panas","Buah","Air mineral"],["Nasi putih","Bakso komplit","Beef teriyaki","Dori asam manis","Omlet","Cah sawi hijau","Bakmie","Kerupuk","Sambal","Buah","Teh panas","Air mineral"],["Nasi putih","Bakso komplit","Dori asam manis","Udang goreng tepung","Ayam kaloke","Soup","Prekedel tahu","Bakmie","Sambal","Kerupuk","Teh panas","Buah","Air mineral"]]},{"price":50000,"paket":[["Nasi putih","Bakso komplit","Daging lada hitam","Ayam kecap","Cap cay","Bihun","Fuyung hay","Sambal","Kerupuk","Teh panas","Buah","Air mineral","Angsle / ronde"],["Nasi putih","Bakso komplit","Beef teriyaki","Dori asam manis","Omlet","Cah sawi hijau","Bakmie","Kerupuk","Sambal","Buah","Teh panas","Air mineral","Angsle / ronde"],["Nasi putih","Bakso komplit","Dori asam manis","Udang goreng tepung","Ayam kaloke","Soup","Prekedel tahu","Bakmie","Sambal","Kerupuk","Teh panas","Buah","Air mineral","Angsle / ronde"]]},{"price":57500,"paket":[["Nasi putih","Nasi goreng","Bakso komplit","Daging lada hitam","Ayam kecap","Cap cay","Bihun","Fuyung hay","Sambal","Kerupuk","Salad buah","Teh panas","Air mineral","Angsle / ronde"],["Nasi putih","Nasi goreng","Beef teriyaki","Dori asam manis","Omlet","Cah sawi hijau","Bakso komplit","Bakmie","Kerupuk","Sambal","Salad buah","Teh panas","Air mineral","Angsle / ronde"],["Nasi putih","Nasi goreng","Dori asam manis","Udang goreng tepung","Ayam kaloke","Soup","Bakso komplit","Prekedel tahu","Bakmie","Sambal","Kerupuk","Teh panas","Salad buah","Air mineral","Angsle / ronde"]]},{"price":60000,"paket":[["Nasi putih","Nasi goreng","Bakso komplit","Daging lada hitam","Ayam kecap","Cap cay","Bihun","Fuyung hay","Sambal","Kerupuk","Salad buah","Teh panas","Air mineral","Angsle / ronde","Pudding"],["Nasi putih","Nasi goreng","Beef teriyaki","Dori asam manis","Omlet","Cah sawi hijau","Bakso komplit","Bakmie","Kerupuk","Sambal","Salad buah","Teh panas","Air mineral","Angsle / ronde","Pudding"],["Nasi putih","Nasi goreng","Dori asam manis","Udang goreng tepung","Ayam kaloke","Soup","Bakso komplit","Prekedel tahu","Bakmie","Sambal","Kerupuk","Teh panas","Salad buah","Air mineral","Angsle / ronde","Pudding"]]}]},{"key":"box","name":"Nasi Box / Nasi Kotak","tiers":[{"price":20000,"paket":[["Nasi putih","Ayam bakar","Urap-urap","Sambal goreng tempe","Bakwan","Air mineral"],["Nasi putih","Ayam goreng","Buncis wortel","Soun","Tempe mendoan","Air mineral"],["Nasi putih","Ayam kecap","Tumis kacang panjang","Bihun","Bali tahu","Air mineral"],["Nasi putih","Ayam Kentucky","Cah sayur","Bakmie","Tahu goreng","Air mineral","Saus tomat"]]},{"price":22500,"paket":[["Nasi putih","Ayam bakar","Urap-urap","Sambal goreng tempe","Bakwan","Air mineral","Kerupuk","Buah"],["Nasi putih","Ayam goreng","Buncis wortel","Soun","Tempe mendoan","Air mineral","Kerupuk","Buah"],["Nasi putih","Ayam kecap","Tumis kacang panjang","Bihun","Bali tahu","Air mineral","Kerupuk","Buah"],["Nasi putih","Ayam Kentucky","Cah sayur","Bakmie","Tahu goreng","Air mineral","Kerupuk","Buah"]]},{"price":25000,"paket":[["Nasi putih","Ayam bakar","Urap-urap","Sambal goreng tempe","Bakwan","Air mineral","Kerupuk","Buah","Telur Bali 1/2"],["Nasi putih","Ayam goreng","Buncis wortel","Soun","Tempe mendoan","Air mineral","Kerupuk","Buah","Omlet telur"],["Nasi putih","Ayam kecap","Tumis kacang panjang","Bihun","Bali tahu","Air mineral","Kerupuk","Buah","Sambal goreng tahu kikil"],["Nasi putih","Ayam Kentucky","Cah sayur","Bakmie","Tahu goreng","Air mineral","Kerupuk","Buah","Chicken nuggets"]]},{"price":27500,"paket":[["Nasi putih","Ayam bakar","Rolade daging","Tahu Bali","Bakmie","Urap-urap","Buah","Air mineral"],["Nasi putih","Ayam goreng","Rolade daging","Cah sayur","Tumis tahu","Bihun","Kerupuk udang","Buah","Air mineral"],["Nasi putih","Kakap fillet","Rolade daging","Cah buncis wortel","Sambal goreng tempe","Bakmie","Kerupuk udang","Buah","Air mineral"]]},{"price":30000,"paket":[["Nasi putih","Rolade daging","Dori fillet","Tahu Bali","Bakmie","Cah buncis wortel","Buah","Air mineral","Kerupuk udang"],["Nasi putih","Ayam bakar","Udang goreng tepung","Urap-urap","Bakwan jagung","Sambal goreng tempe","Kerupuk","Buah","Air mineral"],["Nasi putih","Ayam goreng","Telur Bali utuh","Bihun","Cah sayur","Sambal goreng tahu","Kerupuk","Buah","Air mineral"]]},{"price":32500,"paket":[["Nasi putih","Rendang daging","Rolade daging","Sambal goreng tahu kikil","Bakmie","Cah buncis wortel","Buah","Air mineral","Kerupuk udang"],["Nasi putih","Lapis daging","Bali telur","Urap-urap","Bakmie","Sambal goreng kentang","Kerupuk","Buah","Air mineral"],["Nasi putih","Daging lada hitam","Fuyung hay","Bihun","Cah aneka sayur","Tahu crispy","Kerupuk","Buah","Air mineral"]]}]}];
+const LBL={pagi:['I','Makan Pagi','Prasmanan'],siang:['II','Makan Siang','Prasmanan'],malam:['III','Makan Malam','Prasmanan'],box:['IV','Nasi Box','Nasi kotak']};
+const rp=n=>'Rp'+n.toLocaleString('id-ID');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let C=DATA[0],T=C.tiers[0];
+const cats=document.getElementById('cats'),prices=document.getElementById('prices');
+cats.innerHTML=DATA.map(c=>`<button type="button" data-k="${c.key}"><b>${LBL[c.key][1].replace('Makan ','')}</b>${LBL[c.key][2]}</button>`).join('');
+function render(push){
+ cats.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===C.key));
+ prices.innerHTML=C.tiers.map(t=>`<button type="button" data-p="${t.price}" class="${t===T?'on':''}">${rp(t.price)}</button>`).join('');
+ const on=prices.querySelector('.on');on&&on.scrollIntoView({block:'nearest',inline:'center'});
+ document.getElementById('ey').textContent=C.name;
+ document.getElementById('ttl').textContent=`Menu ${LBL[C.key][1]} ${C.key==='box'?'':'Prasmanan'}`.trim();
+ document.getElementById('pr').innerHTML=`${rp(T.price)}<small> /${C.key==='box'?'box':'pax'}</small>`;
+ const pk=document.getElementById('pkg');pk.className='pkg c'+T.paket.length;
+ pk.innerHTML=T.paket.map((g,i)=>{const L='ABCD'[i];return `<article class="card pc"><div class="hd"><h3 class="gold">Paket ${L}</h3><span class="cnt">${g.length} item</span></div><ol>${g.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><button class="btn btn-g" type="button" data-o="${i}">Pesan Paket ${L}</button></article>`}).join('');
+ document.getElementById('all').innerHTML=C.tiers.map(t=>`<a href="#${C.key}-${t.price}" data-p="${t.price}"><span>${C.key==='box'?'Box':'Prasmanan'}</span><b>${rp(t.price)}</b></a>`).join('');
+ const h='#'+C.key+'-'+T.price;if(push&&location.hash!==h)history.replaceState(null,'',h);
+}
+cats.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;C=DATA.find(c=>c.key===b.dataset.k);T=C.tiers[0];render(1)});
+prices.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;T=C.tiers.find(t=>t.price==b.dataset.p);render(1)});
+document.getElementById('all').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();T=C.tiers.find(t=>t.price==a.dataset.p);render(1);scrollTo({top:document.querySelector('.info').offsetTop-150,behavior:'smooth'})});
+function fromHash(){const [k,p]=location.hash.slice(1).split('-');const c=DATA.find(x=>x.key===k);if(c){C=c;T=c.tiers.find(t=>t.price==p)||c.tiers[0]}render(0)}
+addEventListener('hashchange',fromHash);fromHash();
+
+/* pemesanan */
+const sh=document.getElementById('sheet'),of=document.getElementById('of');let PI=0;
+const isBox=()=>C.key==='box';
+function syncSheet(){const box=isBox(),cat=!box&&of.lay.value.startsWith('Catering');
+ document.getElementById('w_lay').style.display=box?'none':'';
+ document.getElementById('w_alm').style.display=(box||cat)?'':'none';
+ document.getElementById('l_jml').innerHTML=(box?'Jumlah Box':'Jumlah Porsi')+' <span class="req">*</span>';
+ const n=+of.jml.value||0;document.getElementById('tot').textContent=rp(n*T.price);document.getElementById('tot-n').textContent=n?`${n} × ${rp(T.price)}`:'isi jumlah dulu';}
+document.getElementById('pkg').addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;PI=+b.dataset.o;
+ document.getElementById('sh-t').textContent=`${LBL[C.key][1]} · Paket ${'ABCD'[PI]}`;
+ document.getElementById('sh-s').textContent=`${rp(T.price)} /${isBox()?'box':'pax'} · ${T.paket[PI].join(', ')}`;
+ try{const s=JSON.parse(localStorage.getItem('bw_user')||'{}');['nama','hp','asal'].forEach(k=>{if(s[k]&&!of[k].value)of[k].value=s[k]})}catch(_){}
+ of.tgl.min=new Date().toISOString().slice(0,10);
+ syncSheet();sh.classList.add('on');document.body.style.overflow='hidden';});
+const closeS=()=>{sh.classList.remove('on');document.body.style.overflow=''};
+sh.querySelector('.x').onclick=closeS;sh.addEventListener('click',e=>{if(e.target===sh)closeS()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeS()});
+of.addEventListener('input',syncSheet);of.addEventListener('change',syncSheet);
+of.addEventListener('submit',e=>{e.preventDefault();
+ const box=isBox(),cat=!box&&of.lay.value.startsWith('Catering');
+ const need=['nama','hp','tgl','jml'].concat(box||cat?['alm']:[]);let bad=null;
+ of.querySelectorAll('.fld').forEach(f=>f.classList.remove('err'));
+ need.forEach(k=>{if(!of[k].value.trim()){of[k].closest('.fld').classList.add('err');bad=bad||of[k]}});
+ if(bad){bad.focus();return}
+ try{localStorage.setItem('bw_user',JSON.stringify({nama:of.nama.value,hp:of.hp.value,asal:of.asal.value}))}catch(_){}
+ const [y,m,d]=of.tgl.value.split('-');const n=+of.jml.value;
+ const L=[`*PESANAN ${LBL[C.key][1].toUpperCase()}${box?'':' PRASMANAN'}*`,'_via website brawijayaolehdian.github.io_','',
+  `• Paket: ${'ABCD'[PI]} · ${rp(T.price)}/${box?'box':'pax'}`,`• Menu: ${T.paket[PI].join(', ')}`,
+  `• Nama: ${of.nama.value}`,`• WA: ${of.hp.value}`];
+ if(of.asal.value)L.push(`• Instansi/Kota: ${of.asal.value}`);
+ if(!box)L.push(`• Layanan: ${of.lay.value}`);
+ L.push(`• Tanggal: ${d}/${m}/${y}`);if(of.jam.value)L.push(`• Jam: ${of.jam.value}`);
+ L.push(`• Jumlah: ${n} ${box?'box':'porsi'}`);if(box||cat)L.push(`• Alamat: ${of.alm.value}`);
+ L.push(`• Perkiraan total: ${rp(n*T.price)}`);if(of.cat.value)L.push(`• Catatan: ${of.cat.value}`);
+ L.push('','Mohon konfirmasinya, Mbak Dian. Terima kasih 🙏');
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n')),'_blank');});
+</script>
+</body>
+</html>

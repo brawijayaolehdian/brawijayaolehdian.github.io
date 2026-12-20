@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1b1711">
+<meta name="theme-color" content="#1d1812">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="img/dian.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 <style>
 /* HERO */
 .hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:46vh 0 46px;position:relative;isolation:isolate;overflow:hidden}
@@ -71,7 +71,7 @@
 .stack .b img{width:100%;height:100%;object-fit:cover}
 .stack .badge{position:absolute;left:14px;bottom:56px;background:var(--grad);color:#1a1405;border-radius:12px;padding:8px 14px;font-weight:600;font-size:11.5px;box-shadow:var(--sh)}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
-.feat div{padding:12px;border-radius:12px;border:1px solid var(--line);background:rgba(23,20,15,.6)}
+.feat div{padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);box-shadow:0 4px 14px rgba(120,90,30,.06)}
 .feat b{display:block;font-size:12.5px;color:var(--gold2);margin-bottom:2px}
 .feat span{font-size:11.5px;color:var(--mut);line-height:1.5;display:block;text-align:left}
 
@@ -113,9 +113,9 @@
 .prods{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin-top:26px}
 @media(min-width:900px){.prods{grid-template-columns:repeat(4,1fr)}}
 .prod{overflow:hidden}
-.prod .im{aspect-ratio:1;overflow:hidden;background:#1a1610}
+.prod .im{aspect-ratio:1;overflow:hidden;background:var(--bg2)}
 .prod img{width:100%;height:100%;object-fit:cover}
-.prod .im.nf{display:grid;place-items:center;background:linear-gradient(160deg,#3a2f1f,#241e15)}.prod .im.nf:after{content:"Brawijaya";font-family:"Playfair Display",serif;font-size:20px;color:var(--gold2)}.prod .im.nf img{display:none}
+.prod .im.nf{display:grid;place-items:center;background:var(--bg2)}.prod .im.nf:after{content:"Brawijaya";font-family:"Playfair Display",serif;font-size:20px;color:var(--gold2)}.prod .im.nf img{display:none}
 .prod div{padding:10px 12px 12px}
 .prod h4{font-size:12.5px;color:var(--gold2);font-weight:600}
 .prod small{font-size:11px;color:var(--mut)}
@@ -149,7 +149,7 @@
 @media(min-width:760px){.gal figure{margin-bottom:14px}}
 .gal img{width:100%;transition:transform .6s}
 .gal figure:hover img{transform:scale(1.05)}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:11px;color:var(--gold2);background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:11px;color:#f6e3a1;background:linear-gradient(transparent,rgba(0,0,0,.85))}
 .gal figure[hidden]{display:none}
 
 /* paket */
@@ -172,14 +172,36 @@
 .fa:hover img{transform:scale(1.05)}
 .fa:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,16,11,.88))}
 .fa div{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:12px}
-.fa b{display:block;font-family:'Playfair Display',serif;font-size:15px;color:var(--gold2);line-height:1.2}
+.fa b{display:block;font-family:'Playfair Display',serif;font-size:15px;color:#f6e3a1;line-height:1.2}
 .fa span{font-size:11px;color:#e6dcc5;line-height:1.45;display:block;margin-top:2px}
-.fa .src{position:absolute;top:8px;right:8px;z-index:1;font-size:9px;letter-spacing:.08em;background:rgba(20,16,11,.7);color:var(--gold2);padding:2px 7px;border-radius:999px;border:1px solid var(--line)}
-.fa.txt{cursor:default;display:flex;flex-direction:column;justify-content:center;padding:16px;background:linear-gradient(160deg,#3a2f1f,#241e15)}
+.fa .src{position:absolute;top:8px;right:8px;z-index:1;font-size:9px;letter-spacing:.08em;background:rgba(20,16,11,.7);color:#f6e3a1;padding:2px 7px;border-radius:999px;border:1px solid var(--line)}
+.fa.txt{cursor:default;display:flex;flex-direction:column;justify-content:center;padding:16px;background:var(--cardbg)}
+.fa.txt b{color:var(--gold2)}.fa.txt span{color:var(--mut)}
 .fa.txt:after{display:none}.fa.txt div{position:static;padding:0}
 .fa.txt i{font-style:normal;font-size:26px;line-height:1;margin-bottom:8px}
 .gstar{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:12px;background:rgba(243,217,139,.06)}
 .gstar b{color:var(--gold2)}
+
+
+/* testimoni */
+.gsum{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;padding:16px 20px;margin:26px auto 0;max-width:560px}
+.gsum .glogo{width:34px;height:34px}
+.gs-n{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;line-height:1;color:var(--txt)}
+.gs-n span{font-size:16px;color:#e0a82e;letter-spacing:2px;margin-left:6px}.gs-n i{font-style:normal;color:#e0a82e;opacity:.4}
+.gsum small{font-size:11.5px;color:var(--mut)}
+.gsum .btn{margin-left:auto}@media(max-width:520px){.gsum .btn{margin:0;width:100%}}
+.tcs{display:grid;gap:14px;margin-top:20px;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tcs::-webkit-scrollbar{display:none}
+@media(min-width:760px){.tcs{grid-auto-columns:46%}}
+@media(min-width:1080px){.tcs{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}}
+.tc{padding:18px;scroll-snap-align:start;display:flex;flex-direction:column;position:relative}
+.tc .th{display:flex;align-items:center;gap:10px}
+.tc .av{width:42px;height:42px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-weight:600;color:#3a2a08;font-size:14px;flex:0 0 auto;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--line)}
+.tc b{display:block;font-size:13px;line-height:1.2}.tc small{font-size:10.5px;color:var(--mut)}
+.tc .glogo{width:22px;height:22px;margin-left:auto;flex:0 0 auto}
+.tc .st{color:#e0a82e;letter-spacing:2px;margin:10px 0 6px;font-size:14px}.tc .st i{font-style:normal;opacity:.3}
+.tc blockquote{font-size:13px;line-height:1.65;text-align:justify;-webkit-hyphens:auto;hyphens:auto;flex:1;color:var(--txt);font-style:italic}
+.tc .src{font-size:11px;color:var(--gold);margin-top:12px;font-weight:500}
 
 /* reservasi */
 .res{margin-top:26px;padding:18px}
@@ -210,7 +232,7 @@
 .loc .card{padding:20px}
 .loc dl{display:grid;gap:12px;font-size:12.5px}
 .loc dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
-.loc iframe{width:100%;height:100%;min-height:300px;border:0;border-radius:var(--r);filter:grayscale(.4) invert(.9) hue-rotate(180deg) contrast(.9)}
+.loc iframe{width:100%;height:100%;min-height:300px;border:0;border-radius:var(--r);filter:sepia(.12) saturate(.9)}
 </style>
 </head>
 <body>
@@ -224,11 +246,11 @@
  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
 </svg>
 
-<nav class="nav" id="nav">
+<nav class="nav dk" id="nav">
  <div class="wrap">
   <a href="#top" class="brand"><img src="img/dian.jpg" alt="Dian Brawijaya"><span><b>Dian Brawijaya</b><small>Istana Oleh-Oleh · Batu</small></span></a>
   <div class="links">
-   <a href="#tentang">Tentang</a><a href="#layanan">Layanan</a><a href="menu.html">Menu</a><a href="#fasilitas">Fasilitas</a><a href="#oleh2">Oleh-Oleh</a><a href="#video">Video</a><a href="#galeri">Galeri</a><a href="#reservasi">Reservasi</a><a href="#lokasi">Lokasi</a>
+   <a href="#tentang">Tentang</a><a href="#layanan">Layanan</a><a href="menu.html">Menu</a><a href="#fasilitas">Fasilitas</a><a href="#oleh2">Oleh-Oleh</a><a href="#video">Video</a><a href="#galeri">Galeri</a><a href="#testimoni">Testimoni</a><a href="#reservasi">Reservasi</a><a href="#lokasi">Lokasi</a>
   </div>
   <div style="display:flex;gap:8px">
    <a class="btn btn-o hide-m" href="menu.html">Lihat Menu</a>
@@ -237,7 +259,7 @@
  </div>
 </nav>
 
-<header class="hero" id="top">
+<header class="hero dk" id="top">
  <div class="bg" role="img" aria-label="Gedung Brawijaya Istana Oleh-Oleh Kota Batu"></div>
  <div class="wrap">
   <div class="rv">
@@ -270,7 +292,7 @@
  </div>
 </header>
 
-<div class="mq" aria-hidden="true"><div>
+<div class="mq dk" aria-hidden="true"><div>
  <span>Transit Rombongan</span><span>Parkir Bus Luas</span><span>Resto Prasmanan</span><span>Catering &amp; Nasi Box</span><span>Tiket Wisata Diskon</span><span>Outbound</span><span>Hotel &amp; Villa</span><span>Sewa Bus</span><span>Kunjungan Industri</span>
  <span>Transit Rombongan</span><span>Parkir Bus Luas</span><span>Resto Prasmanan</span><span>Catering &amp; Nasi Box</span><span>Tiket Wisata Diskon</span><span>Outbound</span><span>Hotel &amp; Villa</span><span>Sewa Bus</span><span>Kunjungan Industri</span>
 </div></div>
@@ -382,7 +404,7 @@
  </div>
 </section>
 
-<section id="video">
+<section id="video" class="dk">
  <div class="wrap center">
   <div class="rv"><span class="eyebrow">Dokumentasi Video</span><h2 class="h2">Suasana <span class="gold">nyata</span> di Brawijaya</h2><p class="lead">Rekaman langsung kegiatan rombongan: kedatangan bus, eskalator, resto prasmanan, dan welcome snack.</p><span class="orn"></span></div>
   <div class="tabs" id="vtabs"><button class="on" data-f="all">Semua</button><button data-f="area">Area &amp; Parkir</button><button data-f="resto">Resto &amp; Prasmanan</button><button data-f="tamu">Rombongan</button></div>
@@ -395,6 +417,14 @@
   <div class="rv"><span class="eyebrow">Galeri Foto</span><h2 class="h2">Momen bersama <span class="gold">rombongan</span></h2><span class="orn"></span></div>
   <div class="tabs" id="gtabs"><button class="on" data-f="all">Semua</button><button data-f="area">Area &amp; Parkir</button><button data-f="resto">Kuliner</button><button data-f="tamu">Tamu Rombongan</button></div>
   <div class="gal" id="gal" style="text-align:left"></div>
+ </div>
+</section>
+
+<section id="testimoni" class="alt">
+ <div class="wrap">
+  <div class="center rv"><span class="eyebrow">Testimoni</span><h2 class="h2">Kata <span class="gold">pengunjung</span> kami</h2><p class="lead">Ulasan asli pengunjung Brawijaya Istana Oleh-Oleh di Google Maps, ditampilkan apa adanya.</p><span class="orn"></span></div>
+  <div class="gsum card rv"><svg class="glogo" viewBox="0 0 48 48" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.6A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.6l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.2-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg><div><div class="gs-n">4,3 <span>★★★★<i>★</i></span></div><small>dari 12.006 ulasan Google</small></div><a class="btn btn-g" href="https://www.google.com/maps/place/Brawijaya+Istana+Oleh+-+Oleh/data=!4m2!3m1!1s0x2e7880d1e41f4c99:0x294197235479e1b0" target="_blank" rel="noopener">Baca semua ulasan</a></div>
+  <div class="tcs" id="tcs"><article class="card tc rv"><div class="th"><span class="av">AR</span><div><b>Ary Ratnaningtyas</b><small>Local Guide</small></div><svg class="glogo" viewBox="0 0 48 48" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.6A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.6l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.2-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div><div class="st">★★★★★<i></i></div><blockquote>“Banyak pilihan oleh oleh yang cocok untuk dijadikan buah tangan. Mulai dari makanan hingga pakaian. Tempat parkir luas, tempat berjualan juga luas dan nyaman, terdapat beberapa kasir sehingga tidak membuat antrian panjang”</blockquote><a class="src" href="https://www.google.com/maps/place/Brawijaya+Istana+Oleh+-+Oleh/data=!4m2!3m1!1s0x2e7880d1e41f4c99:0x294197235479e1b0" target="_blank" rel="noopener">Lihat di Google Maps →</a></article><article class="card tc rv"><div class="th"><span class="av">FH</span><div><b>Fajriyan Hardiana</b><small>Local Guide</small></div><svg class="glogo" viewBox="0 0 48 48" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.6A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.6l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.2-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div><div class="st">★★★★<i>★</i></div><blockquote>“Memiliki tempat parkir bis yang luas. Ada tempat sholat juga yang bisa buat berjamaah. Alhamdulillah nyaman tempatnya”</blockquote><a class="src" href="https://www.google.com/maps/place/Brawijaya+Istana+Oleh+-+Oleh/data=!4m2!3m1!1s0x2e7880d1e41f4c99:0x294197235479e1b0" target="_blank" rel="noopener">Lihat di Google Maps →</a></article><article class="card tc rv"><div class="th"><span class="av">M</span><div><b>Mayangsari27</b><small>Local Guide</small></div><svg class="glogo" viewBox="0 0 48 48" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.6A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.6l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.2-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div><div class="st">★★★★★<i></i></div><blockquote>“Terletak dekat dg Alun² Kota Batu ya. Area parkir luasss bgt utk semua kendaraan ya.”</blockquote><a class="src" href="https://www.google.com/maps/place/Brawijaya+Istana+Oleh+-+Oleh/data=!4m2!3m1!1s0x2e7880d1e41f4c99:0x294197235479e1b0" target="_blank" rel="noopener">Lihat di Google Maps →</a></article><article class="card tc rv"><div class="th"><span class="av">VL</span><div><b>V Laz</b><small>Pengulas Google</small></div><svg class="glogo" viewBox="0 0 48 48" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.6A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.6l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.2-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div><div class="st">★★★★★<i></i></div><blockquote>“Di lantai dasar terdapat mushalla, toilet serta parkir bus wisata.”</blockquote><a class="src" href="https://www.google.com/maps/place/Brawijaya+Istana+Oleh+-+Oleh/data=!4m2!3m1!1s0x2e7880d1e41f4c99:0x294197235479e1b0" target="_blank" rel="noopener">Lihat di Google Maps →</a></article><article class="card tc rv"><div class="th"><span class="av">G3</span><div><b>Grace 3en</b><small>Pengulas Google</small></div><svg class="glogo" viewBox="0 0 48 48" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.6A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.6l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.2-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div><div class="st">★★★★★<i></i></div><blockquote>“Keripik, wedang, teh kopi baju sandal semua ada.”</blockquote><a class="src" href="https://www.google.com/maps/place/Brawijaya+Istana+Oleh+-+Oleh/data=!4m2!3m1!1s0x2e7880d1e41f4c99:0x294197235479e1b0" target="_blank" rel="noopener">Lihat di Google Maps →</a></article></div>
  </div>
 </section>
 
@@ -452,7 +482,7 @@
  </div>
 </section>
 
-<footer>
+<footer class="dk">
  <div class="wrap">
   <div class="serif gold" style="font-size:22px;font-weight:700">Brawijaya</div>
   <div style="font-size:10px;letter-spacing:.3em;margin-bottom:16px">ISTANA OLEH-OLEH KOTA BATU</div>
@@ -469,7 +499,7 @@
 </footer>
 
 <a class="fab" href="https://wa.me/6281333300656?text=Halo%20Mbak%20Dian%2C%20saya%20lihat%20dari%20website" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
-<nav class="dock" aria-label="Navigasi cepat">
+<nav class="dock dk" aria-label="Navigasi cepat">
  <a href="#top"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 9.5V21h14V9.5"/></svg>Beranda</a>
  <a href="#layanan"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Layanan</a>
  <a class="wa" href="https://wa.me/6281333300656?text=Halo%20Mbak%20Dian%2C%20saya%20lihat%20dari%20website" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span><i>Chat</i></a>
@@ -477,7 +507,7 @@
  <a href="#reservasi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15h3"/></svg>Reservasi</a>
 </nav>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="Tutup">×</button><button class="pv" aria-label="Sebelumnya">‹</button><img alt=""><button class="nx" aria-label="Berikutnya">›</button><div class="cap"></div></div>
+<div class="lb dk" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="Tutup">×</button><button class="pv" aria-label="Sebelumnya">‹</button><img alt=""><button class="nx" aria-label="Berikutnya">›</button><div class="cap"></div></div>
 
 <script>
 const WA='6281333300656';

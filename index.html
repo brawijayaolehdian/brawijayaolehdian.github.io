@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="img/dian.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=7">
 <style>
 /* HERO */
 .hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:46vh 0 46px;position:relative;isolation:isolate;overflow:hidden}
@@ -72,7 +72,7 @@
 @media(min-width:900px){.stack{gap:14px}.stack .badge{left:16px;bottom:16px;font-size:12px;padding:8px 14px}}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
 .feat div{padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);box-shadow:0 4px 14px rgba(120,90,30,.06)}
-.feat b{display:block;font-size:12.5px;color:var(--gold2);margin-bottom:2px}
+.feat b{display:block;font-size:12.5px;font-weight:700;color:var(--gold2);margin-bottom:2px}
 .feat span{font-size:11.5px;color:var(--mut);line-height:1.5;display:block;text-align:left}
 
 /* layanan */
@@ -87,7 +87,7 @@
 .svc .im:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(27,23,17,.85))}
 .svc .no{position:absolute;left:10px;top:10px;z-index:1;font-family:'Playfair Display',serif;font-size:12px;color:#1a1405;background:var(--grad);border-radius:999px;padding:2px 9px}
 .svc .bd{padding:12px 12px 14px;display:flex;flex-direction:column;flex:1}
-.svc h3{font-family:'Playfair Display',serif;font-size:15px;line-height:1.25;margin-bottom:5px;color:var(--gold2)}
+.svc h3{font-family:'Playfair Display',serif;font-weight:700;font-size:15px;line-height:1.25;margin-bottom:5px;color:var(--gold2)}
 .svc p{font-size:11.5px;color:var(--mut);line-height:1.55;flex:1;text-align:left}
 .svc .btn{margin-top:10px;padding:8px 12px;font-size:11px;width:100%}
 
@@ -130,8 +130,8 @@
 .center .tabs{justify-content:flex-start}
 @media(min-width:760px){.center .tabs{justify-content:center}}
 .reels{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin-top:12px}
-@media(min-width:760px){.reels{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:1080px){.reels{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:760px){.reels{grid-template-columns:repeat(4,1fr)}}
+
 .reel{position:relative;aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#000}
 .reel video{width:100%;height:100%;object-fit:cover}
 .reel .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.85));transition:.3s;cursor:pointer}
@@ -143,11 +143,11 @@
 .reel[hidden]{display:none}
 
 /* galeri */
-.gal{columns:2;column-gap:10px;margin-top:12px}
-@media(min-width:760px){.gal{columns:3;column-gap:14px}}
-.gal figure{break-inside:avoid;margin-bottom:10px;position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
-@media(min-width:760px){.gal figure{margin-bottom:14px}}
-.gal img{width:100%;transition:transform .6s}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+@media(min-width:760px){.gal{grid-template-columns:repeat(3,1fr);gap:14px}}
+@media(min-width:1080px){.gal{grid-template-columns:repeat(4,1fr)}}
+.gal figure{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;margin:0;box-shadow:var(--sh)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .gal figure:hover img{transform:scale(1.05)}
 .gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:11px;color:#f6e3a1;background:linear-gradient(transparent,rgba(0,0,0,.85))}
 .gal figure[hidden]{display:none}
@@ -353,8 +353,7 @@
    <figure class="fa w2 rv" data-cap="Tampak depan Brawijaya"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb69Je8gnREkgRTzi9MJK9DqvwUFRMI6cVHIibuBd_K3LCKdmNA7cdjLfF_VwvalCJ8T7pH14n8jx_dptEkmmh2thhrenzHAxnuV1P-BrfkM6pQ0JlW9aIsabdxTPKXj1qeyVfIF=w1600-h770-k-no" alt="Tampak depan Brawijaya" loading="lazy" referrerpolicy="no-referrer"><span class="src">Google Bisnis</span><div><b>Gazebo &amp; Teras</b><span>Tempat santai menunggu rombongan.</span></div></figure>
    <div class="fa txt rv"><i>🕌</i><div><b>2 Musala</b><span>Luas, bersih, bisa salat berjamaah.</span></div></div>
    <div class="fa txt rv"><i>🚻</i><div><b>Puluhan Toilet</b><span>Bersih dan mudah dijangkau.</span></div></div>
-   <figure class="fa rv" data-cap="Welcome snack"><img src="img/jajan-pasar.jpg" alt="Welcome snack" loading="lazy"><div><b>Welcome Snack</b><span>Sambutan hangat.</span></div></figure>
-   <div class="fa txt rv"><i>🏧</i><div><b>ATM Center</b><span>Tersedia di depan toko.</span></div></div>
+   <figure class="fa w2 rv" data-cap="Welcome snack"><img src="img/jajan-pasar.jpg" alt="Welcome snack" loading="lazy"><div><b>Welcome Snack</b><span>Sambutan hangat.</span></div></figure>
   </div>
  </div>
 </section>
@@ -577,7 +576,7 @@ const hs=new URLSearchParams(location.search).get('layanan');renderForm(hs||'tra
 
 /* ---------- VIDEO ---------- */
 const VID=[
- ['parkir-bus-malam','Kedatangan bus malam hari','area'],['eskalator-rombongan','Rombongan naik eskalator','tamu'],['eskalator','Eskalator area belanja','area'],
+ ['parkir-bus-malam','Kedatangan bus malam hari','area'],['eskalator-rombongan','Rombongan naik eskalator','tamu'],
  ['prasmanan-resto','Prasmanan Resto Brawijaya','resto'],['makan-rombongan','Makan bersama rombongan','tamu'],['suasana-resto','Suasana resto','resto'],
  ['dinner-bakso-dha','Dinner bakso DHA','resto'],['welcome-snack','Welcome snack rombongan','resto'],['prasmanan-sekolah','Prasmanan rombongan sekolah','tamu']];
 const CAT={area:'Area & Parkir',resto:'Resto & Prasmanan',tamu:'Rombongan'};
@@ -593,8 +592,7 @@ const GAL=[
  ['img/sampul-gedung.jpg','Gedung Brawijaya Istana Oleh-Oleh','area'],['https://lh3.googleusercontent.com/gps-cs-s/ALf8eb53hIARJazkHLBilCLJUj306oFwcr60lZ-aF3GNXvDhwWpNJk1dgPuVELJLRCtai9iEw8K6pocB9yvdkfNyZi7DApnHF6fCuaspUUXt4iHiq14V0HNFarIR-knlxYgHGjaGB3baFQ=w1600-h1200-k-no','Gerbang & halaman parkir (Google Bisnis)','area'],['https://lh3.googleusercontent.com/gps-cs-s/ALf8eb69Je8gnREkgRTzi9MJK9DqvwUFRMI6cVHIibuBd_K3LCKdmNA7cdjLfF_VwvalCJ8T7pH14n8jx_dptEkmmh2thhrenzHAxnuV1P-BrfkM6pQ0JlW9aIsabdxTPKXj1qeyVfIF=w1600-h770-k-no','Tampak depan (Google Bisnis)','area'],
  ['img/parkir-bus-siang.jpg','Parkir bus siang hari','area'],['img/tamu-tour-leader-1.jpg','Bersama tour leader','tamu'],['img/area-belanja-luas.jpg','Area belanja luas','area'],
  ['img/jajan-pasar.jpg','Jajan pasar welcome snack','resto'],['img/parkir-bus-malam.jpg','Parkir bus malam hari','area'],['img/tamu-rombongan-2.jpg','Tamu rombongan','tamu'],
- ['img/kopi-hangat.jpg','Kopi hangat penyambutan','resto'],['img/area-belanja-atas.jpg','Area belanja lantai atas','area'],['img/tamu-rombongan-3.jpg','Rombongan berbelanja','tamu'],
- ['img/parkir-bus-deret.jpg','Bus berderet','area'],['https://brawijayaoleholeh.com/assets/img/slide/Welcome.jpg','Selamat datang di Brawijaya','area']];
+ ['img/kopi-hangat.jpg','Kopi hangat penyambutan','resto'],['img/area-belanja-atas.jpg','Area belanja lantai atas','area'],['img/tamu-rombongan-3.jpg','Rombongan berbelanja','tamu']];
 document.getElementById('gal').innerHTML=GAL.map(([s,t,c],i)=>`<figure class="rv" data-c="${c}" data-i="${i}"><img src="${s}" alt="${t}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${t}</figcaption></figure>`).join('');
 filt(document.getElementById('gtabs'),'#gal figure');
 const lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbc=lb.querySelector('.cap');let li=0;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0a0907">
+<meta name="theme-color" content="#1b1711">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
@@ -15,20 +15,20 @@
 <link rel="icon" href="img/dian.jpg"><link rel="apple-touch-icon" href="img/dian.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=4">
 <style>
 .mh{position:relative;padding:calc(88px + env(safe-area-inset-top,0px)) 0 34px;text-align:center;isolation:isolate;overflow:hidden}
-.mh:before{content:"";position:absolute;inset:0;z-index:-2;background:url(video/prasmanan-resto.jpg) center 30%/cover;filter:blur(2px) brightness(.45);transform:scale(1.08)}
-.mh:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,9,7,.4),var(--bg))}
+.mh:before{content:"";position:absolute;inset:0;z-index:-2;background:url(video/prasmanan-resto.jpg) center 30%/cover;filter:blur(2px) brightness(.62);transform:scale(1.08)}
+.mh:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(27,23,17,.25),var(--bg))}
 .mh h1{font-family:'Playfair Display',serif;font-size:clamp(28px,8vw,52px);line-height:1.1;margin:10px 0 8px}
 .mh p{max-width:560px;margin:0 auto;font-size:13px;color:#d9d0bb;text-align:justify;text-align-last:center}
-.sticky{position:sticky;top:calc(62px + env(safe-area-inset-top,0px));z-index:30;background:rgba(10,9,7,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sticky{position:sticky;top:calc(62px + env(safe-area-inset-top,0px));z-index:30;background:rgba(27,23,17,.93);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px 0 8px}
 .cats button{padding:9px 4px;border-radius:10px;border:1px solid var(--line);font-size:11.5px;color:var(--mut);line-height:1.2;transition:.2s}
 .cats button b{display:block;font-family:'Playfair Display',serif;font-size:14px;color:var(--txt)}
 .cats button.on{background:var(--grad);color:#3a2c08;border-color:transparent}
 .cats button.on b{color:#1a1405}
-.prices{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 0 10px;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.prices{position:relative;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 0 10px;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
 .prices::-webkit-scrollbar{display:none}
 .prices button{flex:0 0 auto;scroll-snap-align:center;font-size:12px;padding:7px 13px;border-radius:999px;border:1px solid var(--line);color:var(--gold2);font-weight:500}
 .prices button.on{background:#f3d98b;color:#1a1405;font-weight:600}
@@ -39,7 +39,7 @@
 .pkg{display:grid;gap:14px;grid-template-columns:1fr}
 @media(min-width:700px){.pkg{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.pkg.c3{grid-template-columns:repeat(3,1fr)}.pkg.c4{grid-template-columns:repeat(4,1fr)}}
-.pc{position:relative;padding:22px 18px 18px;display:flex;flex-direction:column;background:linear-gradient(180deg,#1b1711,#0f0d0a)}
+.pc{position:relative;padding:22px 18px 18px;display:flex;flex-direction:column;background:linear-gradient(180deg,#32291d,#231d15)}
 .pc:before,.pc:after{content:"";position:absolute;width:26px;height:26px;border:1.5px solid var(--gold);pointer-events:none}
 .pc:before{top:8px;left:8px;border-right:0;border-bottom:0;border-top-left-radius:8px}
 .pc:after{bottom:8px;right:8px;border-left:0;border-top:0;border-bottom-right-radius:8px}
@@ -61,7 +61,7 @@
 /* sheet */
 .sheet{position:fixed;inset:0;z-index:95;display:none;background:rgba(0,0,0,.7);align-items:flex-end;justify-content:center}
 .sheet.on{display:flex}
-.sheet .in{width:min(640px,100%);max-height:92vh;max-height:92svh;overflow:auto;background:#14110c;border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;padding:20px 18px calc(20px + var(--safe-b));animation:up .3s ease;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.sheet .in{width:min(640px,100%);max-height:92vh;max-height:92svh;overflow:auto;background:#241e15;border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;padding:20px 18px calc(20px + var(--safe-b));animation:up .3s ease;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 @media(min-width:700px){.sheet{align-items:center}.sheet .in{border-radius:20px;border-bottom:1px solid var(--line)}}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
 .sheet .grab{width:42px;height:4px;border-radius:4px;background:var(--line);margin:-6px auto 14px}
@@ -148,7 +148,7 @@ cats.innerHTML=DATA.map(c=>`<button type="button" data-k="${c.key}"><b>${LBL[c.k
 function render(push){
  cats.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===C.key));
  prices.innerHTML=C.tiers.map(t=>`<button type="button" data-p="${t.price}" class="${t===T?'on':''}">${rp(t.price)}</button>`).join('');
- const on=prices.querySelector('.on');on&&on.scrollIntoView({block:'nearest',inline:'center'});
+ const on=prices.querySelector('.on');on&&(prices.scrollLeft=on.offsetLeft-prices.clientWidth/2+on.offsetWidth/2);
  document.getElementById('ey').textContent=C.name;
  document.getElementById('ttl').textContent=`Menu ${LBL[C.key][1]} ${C.key==='box'?'':'Prasmanan'}`.trim();
  document.getElementById('pr').innerHTML=`${rp(T.price)}<small> /${C.key==='box'?'box':'pax'}</small>`;
